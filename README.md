@@ -81,4 +81,4 @@ tests/app.test.js   automated tests
 
 ## AI assistance
 
-An AI assistant (Claude) was used for guidance, explanations and parts of the code and documentation.
+An AI assistant (Claude) was used for guidance, explanations, much of the code and the documentation.
