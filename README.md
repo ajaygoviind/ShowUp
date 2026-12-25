@@ -1,5 +1,4 @@
 # ShowUp
-# ShowUp
 
 ShowUp is a small web app that helps a group of friends see who is coming to an activity. Anyone in the group can create an activity and answer **present**, **absent** or **unsure**, with an optional reason.
 
